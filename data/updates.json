@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T19:44:24+00:00",
- "since": "2024-12-12",
+ "generated": "2026-12-18T10:37:16+00:00",
+ "since": "2024-12-18",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,14 +8,27 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 60
+   "count": 59
   },
   "EU-Amtsblatt": {
    "ok": true,
-   "count": 101
+   "count": 102
   }
  },
  "items": [
+  {
+   "id": "eu-42025X1902R(01)",
+   "source": "EU-Amtsblatt",
+   "kind": "UN-Regelung im EU-Amtsblatt",
+   "date": "2026-12-18",
+   "title": "Berichtigung der UN-Regelung Nr. 39 — Einheitliche Bedingungen für die Genehmigung der Fahrzeuge hinsichtlich der Geschwindigkeitsmess- und Kilometerzähleinrichtung einschließlich ihres Einbaus [2025/1902] (ABl. L, 2025/1902, 26.9.2025)",
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:42025X1902R(01)",
+   "modules": [
+    "tacho"
+   ],
+   "market": "EU",
+   "firstSeen": "2026-12-18"
+  },
   {
    "id": "eu-32018R0858R(10)",
    "source": "EU-Amtsblatt",
@@ -2119,19 +2132,6 @@
    "modules": [],
    "market": "EU",
    "firstSeen": "2024-12-18"
-  },
-  {
-   "id": "fr-2024-29268",
-   "source": "Federal Register",
-   "kind": "Regel (Final Rule)",
-   "date": "2024-12-17",
-   "title": "Implementing the Whistleblower Provisions of the Vehicle Safety Act",
-   "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29268/implementing-the-whistleblower-provisions-of-the-vehicle-safety-act",
-   "summary": "This final rule addresses an important source of motor vehicle safety information and fulfills a requirement in the Motor Vehicle Safety Whistleblower Act (Whistleblower Act) that NHTSA promulgate regulations on the requirements of the Act, in complement to NHTSA's existing whistleblower program. The Whistleblower Act authorizes the Secretary of Transportation to pay an award, subject to certain l",
-   "effective": "2025-01-16",
-   "modules": [],
-   "market": "USA",
-   "firstSeen": "2024-12-17"
   },
   {
    "id": "ecfr-571.139-2023-12-05",
