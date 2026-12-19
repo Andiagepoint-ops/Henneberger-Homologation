@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T10:37:16+00:00",
- "since": "2024-12-18",
+ "generated": "2026-12-19T10:06:41+00:00",
+ "since": "2024-12-19",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,11 +8,11 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 59
+   "count": 58
   },
   "EU-Amtsblatt": {
    "ok": true,
-   "count": 102
+   "count": 101
   }
  },
  "items": [
@@ -2108,30 +2108,6 @@
    ],
    "market": "USA",
    "firstSeen": "2024-12-20"
-  },
-  {
-   "id": "fr-2024-29862",
-   "source": "Federal Register",
-   "kind": "Regel (Final Rule)",
-   "date": "2024-12-18",
-   "title": "Event Data Recorders",
-   "url": "https://www.federalregister.gov/documents/2024/12/18/2024-29862/event-data-recorders",
-   "summary": "This final rule amends regulations regarding event data recorders (EDRs) to extend the EDR recording period for timed data metrics from 5 seconds of pre-crash data at a frequency of 2 Hz to 20 seconds of pre-crash data at a frequency of 10 Hz. This final rule responds to the mandate of the Fixing America's Surface Transportation Act (FAST Act) to establish the appropriate recording period in NHTSA",
-   "effective": "2025-01-17",
-   "modules": [],
-   "market": "USA",
-   "firstSeen": "2024-12-18"
-  },
-  {
-   "id": "eu-52024DC0582",
-   "source": "EU-Amtsblatt",
-   "kind": "EU-Vorschlag / Mitteilung",
-   "date": "2024-12-18",
-   "title": "BERICHT DER KOMMISSION AN DAS EUROPÄISCHE PARLAMENT UND DEN RAT über die Ausübung der der Kommission übertragenen Befugnis zum Erlass delegierter Rechtsakte gemäß Verordnung (EU) 2019/2144 des Europäischen Parlaments und des Rates vom 27. November 2019 über die Typgenehmigung von Kraftfahrzeugen und",
-   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52024DC0582",
-   "modules": [],
-   "market": "EU",
-   "firstSeen": "2024-12-18"
   },
   {
    "id": "ecfr-571.139-2023-12-05",
