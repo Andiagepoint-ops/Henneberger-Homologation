@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T10:06:41+00:00",
- "since": "2024-12-19",
+ "generated": "2026-12-21T11:54:27+00:00",
+ "since": "2024-12-21",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 58
+   "count": 57
   },
   "EU-Amtsblatt": {
    "ok": true,
@@ -2093,21 +2093,6 @@
    "modules": [],
    "market": "USA",
    "firstSeen": "2024-12-30"
-  },
-  {
-   "id": "fr-2024-28707",
-   "source": "Federal Register",
-   "kind": "Regel (Final Rule)",
-   "date": "2024-12-20",
-   "title": "Federal Motor Vehicle Safety Standards; FMVSS No. 305a Electric-Powered Vehicles: Electric Powertrain Integrity Global Technical Regulation No. 20 Incorporation by Reference",
-   "url": "https://www.federalregister.gov/documents/2024/12/20/2024-28707/federal-motor-vehicle-safety-standards-fmvss-no-305a-electric-powered-vehicles-electric-powertrain",
-   "summary": "Consistent with a Global Technical Regulation on electric vehicle safety, NHTSA is establishing Federal Motor Vehicle Safety Standard (FMVSS) No. 305a to replace FMVSS No. 305, \"Electric-powered vehicles: Electrolyte spillage and electrical shock protection.\" Among other improvements, FMVSS No. 305a applies to light and heavy vehicles and includes performance requirements for the propulsion batter",
-   "effective": "2025-02-18",
-   "modules": [
-    "hv"
-   ],
-   "market": "USA",
-   "firstSeen": "2024-12-20"
   },
   {
    "id": "ecfr-571.139-2023-12-05",
