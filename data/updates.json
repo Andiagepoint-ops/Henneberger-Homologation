@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T11:54:27+00:00",
- "since": "2024-12-21",
+ "generated": "2026-12-31T12:25:14+00:00",
+ "since": "2024-12-31",
  "sources": {
   "eCFR": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Federal Register": {
    "ok": true,
-   "count": 57
+   "count": 56
   },
   "EU-Amtsblatt": {
    "ok": true,
@@ -2080,19 +2080,6 @@
    ],
    "market": "USA",
    "firstSeen": "2025-01-03"
-  },
-  {
-   "id": "fr-2024-31141",
-   "source": "Federal Register",
-   "kind": "Regel (Final Rule)",
-   "date": "2024-12-30",
-   "title": "Federal Motor Vehicle Safety Standards; Lamps, Reflective Devices, and Associated Equipment, Adaptive Driving Beam Headlamps",
-   "url": "https://www.federalregister.gov/documents/2024/12/30/2024-31141/federal-motor-vehicle-safety-standards-lamps-reflective-devices-and-associated-equipment-adaptive",
-   "summary": "This document responds to the petitions for reconsideration of the February 22, 2022, final rule that amended Federal Motor Vehicle Safety Standard (FMVSS) No. 108, \"Lamps, reflective devices, and associated equipment,\" to enable certification of adaptive driving beam (ADB) headlighting systems on vehicles sold in the United States. This document denies all petitions for reconsideration received i",
-   "effective": null,
-   "modules": [],
-   "market": "USA",
-   "firstSeen": "2024-12-30"
   },
   {
    "id": "ecfr-571.139-2023-12-05",
